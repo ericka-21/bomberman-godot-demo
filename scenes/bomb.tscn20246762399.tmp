@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://byhdtfrfm28ap"]
+
+[ext_resource type="Texture2D" uid="uid://bp4l0fx20dwhh" path="res://sprites/bomb.png" id="1_4kkau"]
+[ext_resource type="Script" uid="uid://5yl5hfi28n3v" path="res://scripts/bomb.gd" id="1_vpdcx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vpdcx"]
+atlas = ExtResource("1_4kkau")
+region = Rect2(1, 0, 17, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j15uc"]
+atlas = ExtResource("1_4kkau")
+region = Rect2(18, 0, 17, 22)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84slv"]
+atlas = ExtResource("1_4kkau")
+region = Rect2(35, 0, 17, 22)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nxi8k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vpdcx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j15uc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_84slv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j15uc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vpdcx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1041049434]
+disable_mode = 1
+script = ExtResource("1_vpdcx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1262573572]
+texture_filter = 1
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_nxi8k")
+autoplay = "default"
+frame_progress = 0.36354998

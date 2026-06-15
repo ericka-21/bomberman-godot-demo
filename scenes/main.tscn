@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://d4a38cehdpolu"]
+
+[ext_resource type="PackedScene" uid="uid://bg83xog0t6v78" path="res://scenes/playermain.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://c0pvoau1rlf0o" path="res://scenes/enemy.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://cbrgim4cahk0g" path="res://scenes/level.tscn" id="3_sugp2"]
+
+[node name="Main" type="Node2D" unique_id=846726650]
+
+[node name="Node2D" parent="." unique_id=1957297286 instance=ExtResource("3_sugp2")]
+position = Vector2(384, 192)
+
+[node name="player" parent="." unique_id=758835012 instance=ExtResource("1_o5qli")]
+position = Vector2(120, 48)
+
+[node name="enemigo" parent="." unique_id=159871382 instance=ExtResource("2_0wfyh")]
+position = Vector2(552, 216)
+
+[node name="Enemigo" parent="." unique_id=1563860251 instance=ExtResource("2_0wfyh")]
+position = Vector2(552, 600)
+
+[node name="Enemigo2" parent="." unique_id=1291555514 instance=ExtResource("2_0wfyh")]
+position = Vector2(640, 312)

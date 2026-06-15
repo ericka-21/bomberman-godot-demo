@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bg83xog0t6v78"]
+
+[ext_resource type="Script" uid="uid://s0nkillos47f" path="res://scripts/playermain.gd" id="1_3w2et"]
+[ext_resource type="PackedScene" uid="uid://csxkv4o1yib2k" path="res://scenes/player.tscn" id="1_krilj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3w2et"]
+size = Vector2(28, 35)
+
+[node name="Player" type="CharacterBody2D" unique_id=758835012]
+script = ExtResource("1_3w2et")
+
+[node name="AnimatedSprite2D" parent="." unique_id=1617729964 instance=ExtResource("1_krilj")]
+scale = Vector2(3, 3)
+animation = &"idleD"
+
+[node name="bomberhitbox" type="CollisionShape2D" parent="." unique_id=1597535025]
+position = Vector2(0, 18.5)
+shape = SubResource("RectangleShape2D_3w2et")
